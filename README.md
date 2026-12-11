@@ -1,4 +1,4 @@
-# DevOps-Practices-veya-CI-CD-Traffic-Management
+# CI-CD-Traffic-Management
 
 [Kong alternatifi open source proxy çözümleri](https://medium.com/@esmanurozmen111/kong-alternatifi-open-source-proxy-%C3%A7%C3%B6z%C3%BCmleri-13239399becb?sharedUserId=esmanurozmen111)
 
